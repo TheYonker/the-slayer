@@ -41,6 +41,8 @@ From 4:00 on, every spawn rate goes up 1.15x every 30 seconds. Witches keep thei
 All of these numbers are in the tuning block at the top of `game.js`.
 
 ## Art
+How this was made
+I designed the game and sketched the characters. The game code and the sprite-generation scripts were written with AI coding tools;
 
 Every sprite is drawn in code. The scripts are in `sprites/`, and `build_assets.py` runs them and packs the results into `assets.js` (needs Python and Pillow):
 
